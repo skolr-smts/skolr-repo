@@ -1,0 +1,11 @@
+.dart_tool/
+build/
+
+# IDE and local machine files
+.idea/
+*.iml
+
+# Environment and secret files
+.env
+*.env
+serviceAccountKey.json
